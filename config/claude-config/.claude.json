@@ -3,23 +3,13 @@
   "userID": "79a0ae643d94a5d625b919a93fcac7ca432fca3defd3ddc8d43b0a2b590076f5",
   "projects": {
     "/config": {
-      "allowedTools": [
-        {
-          "tool": "bash",
-          "allowed_commands": [
-            "ha",
-            "hassio", 
-            "homeassistant",
-            "hass"
-          ]
-        }
-      ],
+      "allowedTools": [],
       "history": [],
       "mcpContextUris": [],
       "mcpServers": {},
       "enabledMcpjsonServers": [],
       "disabledMcpjsonServers": [],
-      "hasTrustDialogAccepted": false,
+      "hasTrustDialogAccepted": true,
       "projectOnboardingSeenCount": 0,
       "hasClaudeMdExternalIncludesApproved": false,
       "hasClaudeMdExternalIncludesWarningShown": false
